@@ -1,0 +1,15 @@
+node_modules/
+release/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Local server database and logs
+server_data/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
