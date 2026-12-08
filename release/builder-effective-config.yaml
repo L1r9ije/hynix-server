@@ -1,0 +1,38 @@
+directories:
+  output: release
+  buildResources: build
+appId: net.hynix.loader
+productName: Hynix Loader
+asar: true
+asarUnpack: []
+files:
+  - filter:
+      - dist/**/*
+      - electron/**/*
+      - updates.json
+      - package.json
+      - server-config.json
+      - catalog/**/*
+portable:
+  artifactName: HynixLoader-${version}.exe
+  requestExecutionLevel: user
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  sign: null
+  signingHashAlgorithms: null
+nsis:
+  oneClick: true
+  perMachine: false
+  allowElevation: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Hynix Loader
+  artifactName: ${productName}-Setup-${version}.${ext}
+electronVersion: 33.4.11
